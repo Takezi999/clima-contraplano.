@@ -288,7 +288,7 @@ var max=s.scrollWidth-s.clientWidth;
 if((dirAr<0&&s.scrollLeft<=0)||(dirAr>0&&s.scrollLeft>=max)){dirAr=0;raf=0;last=0;flechas();return;}
 if(!last){last=ts;}
 var dt=Math.min(ts-last,50);last=ts;
-s.scrollLeft+=dirAr*dt*0.06;
+s.scrollLeft+=dirAr*dt*0.12;
 flechas();
 raf=requestAnimationFrame(paso);
 }
